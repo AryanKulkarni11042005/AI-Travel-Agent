@@ -1,0 +1,18 @@
+[
+    {
+    "id": 1,
+    "name": "Gateway of India", 
+    "hours_to_explore": 2,
+    "city": "Mumbai",
+    "location_co-ordinates": {"Lat": 18.9220,"Long": 72.8347},
+    "price" : 0
+    },
+    {
+    "id": 2,
+    "name": "CSMT Station", 
+    "hours_to_explore": 1,
+    "city": "Mumbai",
+    "location_co-ordinates": {"Lat": 18.9220,"Long": 72.8347},
+    "price" : 0
+    }
+]

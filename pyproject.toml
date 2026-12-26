@@ -1,7 +1,7 @@
 [project]
 name = "ai-travel-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI Travel Agent"
 readme = "README.md"
 authors = [
     { name = "AryanKulkarni11042005", email = "aryan.kulkarni@vit.edu.in" }
