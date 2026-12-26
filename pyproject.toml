@@ -1,0 +1,17 @@
+[project]
+name = "ai-travel-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "AryanKulkarni11042005", email = "aryan.kulkarni@vit.edu.in" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+ai-travel-agent = "ai_travel_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
