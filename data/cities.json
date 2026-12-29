@@ -1,0 +1,669 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "city": "Visakhapatnam",
+    "page_title": "Visakhapatnam"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "city": "Tirupati",
+    "page_title": "Tirupati"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "city": "Vijayawada",
+    "page_title": "Vijayawada"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "city": "Araku Valley",
+    "page_title": "Araku Valley"
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "city": "Tawang",
+    "page_title": "Tawang"
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "city": "Itanagar",
+    "page_title": "Itanagar"
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "city": "Ziro",
+    "page_title": "Ziro"
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "city": "Bomdila",
+    "page_title": "Bomdila"
+  },
+  {
+    "state": "Assam",
+    "city": "Guwahati",
+    "page_title": "Guwahati"
+  },
+  {
+    "state": "Assam",
+    "city": "Jorhat",
+    "page_title": "Jorhat"
+  },
+  {
+    "state": "Assam",
+    "city": "Tezpur",
+    "page_title": "Tezpur"
+  },
+  {
+    "state": "Assam",
+    "city": "Majuli",
+    "page_title": "Majuli"
+  },
+  {
+    "state": "Bihar",
+    "city": "Patna",
+    "page_title": "Patna"
+  },
+  {
+    "state": "Bihar",
+    "city": "Bodh Gaya",
+    "page_title": "Bodh Gaya"
+  },
+  {
+    "state": "Bihar",
+    "city": "Rajgir",
+    "page_title": "Rajgir"
+  },
+  {
+    "state": "Bihar",
+    "city": "Nalanda",
+    "page_title": "Nalanda"
+  },
+  {
+    "state": "Chhattisgarh",
+    "city": "Raipur",
+    "page_title": "Raipur"
+  },
+  {
+    "state": "Chhattisgarh",
+    "city": "Jagdalpur",
+    "page_title": "Jagdalpur"
+  },
+  {
+    "state": "Chhattisgarh",
+    "city": "Bilaspur",
+    "page_title": "Bilaspur (Chhattisgarh)"
+  },
+  {
+    "state": "Goa",
+    "city": "Panaji",
+    "page_title": "Panaji"
+  },
+  {
+    "state": "Goa",
+    "city": "Margao",
+    "page_title": "Margao"
+  },
+  {
+    "state": "Goa",
+    "city": "Old Goa",
+    "page_title": "Old Goa"
+  },
+  {
+    "state": "Goa",
+    "city": "Calangute",
+    "page_title": "Calangute"
+  },
+  {
+    "state": "Gujarat",
+    "city": "Ahmedabad",
+    "page_title": "Ahmedabad",
+    "district_pages": [
+      "Ahmedabad/Central Zone",
+      "Ahmedabad/East Zone",
+      "Ahmedabad/New West Zone",
+      "Ahmedabad/North Zone",
+      "Ahmedabad/South Zone",
+      "Ahmedabad/West Zone"
+    ]
+  },
+  {
+    "state": "Gujarat",
+    "city": "Vadodara",
+    "page_title": "Vadodara"
+  },
+  {
+    "state": "Gujarat",
+    "city": "Dwarka",
+    "page_title": "Dwarka"
+  },
+  {
+    "state": "Gujarat",
+    "city": "Bhuj",
+    "page_title": "Bhuj"
+  },
+  {
+    "state": "Haryana",
+    "city": "Gurugram",
+    "page_title": "Gurugram",
+    "aliases": [
+      "Gurgaon"
+    ]
+  },
+  {
+    "state": "Haryana",
+    "city": "Kurukshetra",
+    "page_title": "Kurukshetra"
+  },
+  {
+    "state": "Haryana",
+    "city": "Faridabad",
+    "page_title": "Faridabad"
+  },
+  {
+    "state": "Haryana",
+    "city": "Panchkula",
+    "page_title": "Panchkula"
+  },
+  {
+    "state": "Himachal Pradesh",
+    "city": "Shimla",
+    "page_title": "Shimla"
+  },
+  {
+    "state": "Himachal Pradesh",
+    "city": "Manali",
+    "page_title": "Manali"
+  },
+  {
+    "state": "Himachal Pradesh",
+    "city": "Dharamsala",
+    "page_title": "Dharamsala"
+  },
+  {
+    "state": "Himachal Pradesh",
+    "city": "Dalhousie",
+    "page_title": "Dalhousie (India)"
+  },
+  {
+    "state": "Jharkhand",
+    "city": "Ranchi",
+    "page_title": "Ranchi"
+  },
+  {
+    "state": "Jharkhand",
+    "city": "Jamshedpur",
+    "page_title": "Jamshedpur"
+  },
+  {
+    "state": "Jharkhand",
+    "city": "Deoghar",
+    "page_title": "Deoghar"
+  },
+  {
+    "state": "Karnataka",
+    "city": "Bengaluru",
+    "page_title": "Bengaluru",
+    "aliases": [
+      "Bangalore"
+    ],
+    "district_pages": [
+      "Bengaluru/East",
+      "Bengaluru/East Central",
+      "Bengaluru/North",
+      "Bengaluru/South",
+      "Bengaluru/West Central"
+    ]
+  },
+  {
+    "state": "Karnataka",
+    "city": "Mysore",
+    "page_title": "Mysore"
+  },
+  {
+    "state": "Karnataka",
+    "city": "Hampi",
+    "page_title": "Hampi"
+  },
+  {
+    "state": "Karnataka",
+    "city": "Gokarna",
+    "page_title": "Gokarna"
+  },
+  {
+    "state": "Kerala",
+    "city": "Kochi",
+    "page_title": "Kochi",
+    "district_pages": [
+      "Kochi/Ernakulam",
+      "Kochi/Goshree",
+      "Kochi/Kalamassery",
+      "Kochi/Old Kochi",
+      "Kochi/Thrippunithura"
+    ]
+  },
+  {
+    "state": "Kerala",
+    "city": "Thiruvananthapuram",
+    "page_title": "Thiruvananthapuram"
+  },
+  {
+    "state": "Kerala",
+    "city": "Munnar",
+    "page_title": "Munnar"
+  },
+  {
+    "state": "Kerala",
+    "city": "Alappuzha",
+    "page_title": "Alappuzha"
+  },
+  {
+    "state": "Madhya Pradesh",
+    "city": "Bhopal",
+    "page_title": "Bhopal"
+  },
+  {
+    "state": "Madhya Pradesh",
+    "city": "Indore",
+    "page_title": "Indore"
+  },
+  {
+    "state": "Madhya Pradesh",
+    "city": "Khajuraho",
+    "page_title": "Khajuraho"
+  },
+  {
+    "state": "Madhya Pradesh",
+    "city": "Ujjain",
+    "page_title": "Ujjain"
+  },
+  {
+    "state": "Madhya Pradesh",
+    "city": "Gwalior",
+    "page_title": "Gwalior"
+  },
+  {
+    "state": "Maharashtra",
+    "city": "Mumbai",
+    "page_title": "Mumbai",
+    "district_pages": [
+      "Mumbai/Eastern Suburbs",
+      "Mumbai/Elephanta",
+      "Mumbai/Fort",
+      "Mumbai/North",
+      "Mumbai/North Central",
+      "Mumbai/South",
+      "Mumbai/South Central",
+      "Mumbai/Western Suburbs"
+    ]
+  },
+  {
+    "state": "Maharashtra",
+    "city": "Pune",
+    "page_title": "Pune",
+    "district_pages": [
+      "Pune/Central",
+      "Pune/East",
+      "Pune/North",
+      "Pune/South",
+      "Pune/West"
+    ]
+  },
+  {
+    "state": "Maharashtra",
+    "city": "Nagpur",
+    "page_title": "Nagpur"
+  },
+  {
+    "state": "Maharashtra",
+    "city": "Nashik",
+    "page_title": "Nashik"
+  },
+  {
+    "state": "Manipur",
+    "city": "Imphal",
+    "page_title": "Imphal"
+  },
+  {
+    "state": "Manipur",
+    "city": "Moirang",
+    "page_title": "Moirang"
+  },
+  {
+    "state": "Meghalaya",
+    "city": "Shillong",
+    "page_title": "Shillong"
+  },
+  {
+    "state": "Meghalaya",
+    "city": "Cherrapunji",
+    "page_title": "Cherrapunji"
+  },
+  {
+    "state": "Mizoram",
+    "city": "Aizawl",
+    "page_title": "Aizawl"
+  },
+  {
+    "state": "Mizoram",
+    "city": "Champhai",
+    "page_title": "Champhai"
+  },
+  {
+    "state": "Nagaland",
+    "city": "Kohima",
+    "page_title": "Kohima"
+  },
+  {
+    "state": "Nagaland",
+    "city": "Dimapur",
+    "page_title": "Dimapur"
+  },
+  {
+    "state": "Odisha",
+    "city": "Bhubaneswar",
+    "page_title": "Bhubaneswar"
+  },
+  {
+    "state": "Odisha",
+    "city": "Puri",
+    "page_title": "Puri"
+  },
+  {
+    "state": "Odisha",
+    "city": "Konark",
+    "page_title": "Konark"
+  },
+  {
+    "state": "Odisha",
+    "city": "Cuttack",
+    "page_title": "Cuttack"
+  },
+  {
+    "state": "Punjab",
+    "city": "Amritsar",
+    "page_title": "Amritsar"
+  },
+  {
+    "state": "Punjab",
+    "city": "Ludhiana",
+    "page_title": "Ludhiana"
+  },
+  {
+    "state": "Punjab",
+    "city": "Patiala",
+    "page_title": "Patiala"
+  },
+  {
+    "state": "Punjab",
+    "city": "Jalandhar",
+    "page_title": "Jalandhar"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "page_title": "Jaipur"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Udaipur",
+    "page_title": "Udaipur"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jodhpur",
+    "page_title": "Jodhpur"
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jaisalmer",
+    "page_title": "Jaisalmer"
+  },
+  {
+    "state": "Sikkim",
+    "city": "Gangtok",
+    "page_title": "Gangtok"
+  },
+  {
+    "state": "Sikkim",
+    "city": "Pelling",
+    "page_title": "Pelling"
+  },
+  {
+    "state": "Sikkim",
+    "city": "Lachung",
+    "page_title": "Lachung"
+  },
+  {
+    "state": "Sikkim",
+    "city": "Namchi",
+    "page_title": "Namchi"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Chennai",
+    "page_title": "Chennai",
+    "district_pages": [
+      "Chennai/Central",
+      "Chennai/North",
+      "Chennai/South",
+      "Chennai/West"
+    ]
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Madurai",
+    "page_title": "Madurai"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Ooty",
+    "page_title": "Ooty"
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Mamallapuram",
+    "page_title": "Mamallapuram"
+  },
+  {
+    "state": "Telangana",
+    "city": "Hyderabad",
+    "page_title": "Hyderabad",
+    "district_pages": [
+      "Hyderabad/Central",
+      "Hyderabad/East",
+      "Hyderabad/Golconda",
+      "Hyderabad/North",
+      "Hyderabad/Old City",
+      "Hyderabad/South",
+      "Hyderabad/West"
+    ]
+  },
+  {
+    "state": "Telangana",
+    "city": "Warangal",
+    "page_title": "Warangal"
+  },
+  {
+    "state": "Telangana",
+    "city": "Karimnagar",
+    "page_title": "Karimnagar"
+  },
+  {
+    "state": "Tripura",
+    "city": "Agartala",
+    "page_title": "Agartala"
+  },
+  {
+    "state": "Tripura",
+    "city": "Udaipur",
+    "page_title": "Udaipur (Tripura)"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Agra",
+    "page_title": "Agra",
+    "district_pages": [
+      "Agra/City and Fort",
+      "Agra/North",
+      "Agra/Taj Mahal"
+    ]
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Varanasi",
+    "page_title": "Varanasi"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Lucknow",
+    "page_title": "Lucknow"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Mathura",
+    "page_title": "Mathura"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Jhansi",
+    "page_title": "Jhansi"
+  },
+  {
+    "state": "Uttarakhand",
+    "city": "Rishikesh",
+    "page_title": "Rishikesh"
+  },
+  {
+    "state": "Uttarakhand",
+    "city": "Haridwar",
+    "page_title": "Haridwar"
+  },
+  {
+    "state": "Uttarakhand",
+    "city": "Nainital",
+    "page_title": "Nainital"
+  },
+  {
+    "state": "Uttarakhand",
+    "city": "Mussoorie",
+    "page_title": "Mussoorie"
+  },
+  {
+    "state": "West Bengal",
+    "city": "Kolkata",
+    "page_title": "Kolkata",
+    "district_pages": [
+      "Dakshineswar",
+      "Dum Dum",
+      "East Kolkata",
+      "Howrah",
+      "BBD Bagh",
+      "Esplanade (Kolkata)",
+      "Maidan (Kolkata)",
+      "Park Street-South Chowringhee",
+      "North Kolkata",
+      "Northern Suburbs (Kolkata)",
+      "South Kolkata",
+      "Southern Suburbs (Kolkata)"
+    ]
+  },
+  {
+    "state": "West Bengal",
+    "city": "Darjeeling",
+    "page_title": "Darjeeling"
+  },
+  {
+    "state": "West Bengal",
+    "city": "Siliguri",
+    "page_title": "Siliguri"
+  },
+  {
+    "state": "West Bengal",
+    "city": "Kalimpong",
+    "page_title": "Kalimpong"
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "city": "Port Blair",
+    "page_title": "Port Blair"
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "city": "Havelock Island",
+    "page_title": "Havelock Island"
+  },
+  {
+    "state": "Chandigarh",
+    "city": "Chandigarh",
+    "page_title": "Chandigarh"
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "city": "Diu",
+    "page_title": "Diu"
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "city": "Daman",
+    "page_title": "Daman (India)"
+  },
+  {
+    "state": "Delhi",
+    "city": "Delhi",
+    "page_title": "Delhi",
+    "district_pages": [
+      "Delhi/Central",
+      "Delhi/East",
+      "Delhi/North",
+      "Delhi/Old Delhi",
+      "Delhi/South",
+      "Delhi/South East",
+      "Delhi/West",
+      "New Delhi/Central",
+      "New Delhi/North",
+      "New Delhi/South"
+    ]
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "city": "Srinagar",
+    "page_title": "Srinagar"
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "city": "Jammu",
+    "page_title": "Jammu"
+  },
+  {
+    "state": "Ladakh",
+    "city": "Leh",
+    "page_title": "Leh"
+  },
+  {
+    "state": "Ladakh",
+    "city": "Kargil",
+    "page_title": "Kargil"
+  },
+  {
+    "state": "Lakshadweep",
+    "city": "Agatti Island",
+    "page_title": "Agatti Island",
+    "aliases": [
+      "Agatti"
+    ]
+  },
+  {
+    "state": "Puducherry",
+    "city": "Pondicherry",
+    "page_title": "Pondicherry",
+    "aliases": [
+      "Puducherry"
+    ]
+  },
+  {
+    "state": "Puducherry",
+    "city": "Karaikal",
+    "page_title": "Karaikal"
+  }
+]

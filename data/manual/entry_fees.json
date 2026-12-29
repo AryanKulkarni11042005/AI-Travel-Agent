@@ -1,0 +1,677 @@
+[
+  {
+    "source_file": "see.json",
+    "page_title": "Guwahati",
+    "name": "Assam State Museum",
+    "price_raw": "Adult ₹5, child ₹2.50, 300₹ foreigner",
+    "fee_indian": 5,
+    "fee_foreigner": 300,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Patna",
+    "name": "Patna Museum",
+    "price_raw": "Entry for foreigners ₹250, Indians, ₹10 additional ₹250 to see Holy Relic Casket.",
+    "fee_indian": 10,
+    "fee_foreigner": 250,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Bhuj",
+    "name": "Bharatiya Sanskriti Darshan Folk Art Museum",
+    "price_raw": "₹10 for locals, ₹50 for foreigners",
+    "fee_indian": null,
+    "fee_foreigner": 50,
+    "note": "Lower price is for 'locals', not stated as Indians"
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Bengaluru",
+    "name": "Bangalore Palace",
+    "price_raw": "₹100/450 for Indians/foreigners and ₹675 for a still camera. This includes an audio guide that points out rooms, photos and other things",
+    "fee_indian": 100,
+    "fee_foreigner": 450,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Bengaluru",
+    "name": "Tipu Sultan's Summer Palace",
+    "price_raw": "₹20 for Indians/SAARC/BIMSTEC citizens and ₹250 for foreigners (tickets only available online, you will need a phone with a QR code scanner and mobile data)",
+    "fee_indian": 20,
+    "fee_foreigner": 250,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Bengaluru",
+    "name": "National Gallery of Modern Art",
+    "price_raw": "₹20 for Indian citizens, ₹500 for foreigners",
+    "fee_indian": 20,
+    "fee_foreigner": 500,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Mysore",
+    "name": "Mysore Palace",
+    "price_raw": "₹100 for both Indian and foreign adults",
+    "fee_indian": 100,
+    "fee_foreigner": 100,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Hampi",
+    "name": "Vithala Temple",
+    "price_raw": "₹600 for foreigners (incl. Lotus Mahal and the Archeologic Museum)",
+    "fee_indian": null,
+    "fee_foreigner": 600,
+    "note": "Foreigner ticket also covers Lotus Mahal and the Archeologic Museum"
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Hampi",
+    "name": "Zanana Enclosure",
+    "price_raw": "₹600 for foreigners (incl. Vithala temple and the Archeologic Museum)",
+    "fee_indian": null,
+    "fee_foreigner": 600,
+    "note": "Foreigner ticket also covers Vithala temple and the Archeologic Museum, shared ticket with Vithala Temple"
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Kochi",
+    "name": "Indian Naval Maritime Museum",
+    "price_raw": "₹200 for foreign adults, ₹50 for Indians",
+    "fee_indian": 50,
+    "fee_foreigner": 200,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Kochi",
+    "name": "Hill Palace Museum",
+    "price_raw": "Indians ₹20, foreigners ₹500 (including Deer Park and all attractions)",
+    "fee_indian": 20,
+    "fee_foreigner": 500,
+    "note": "Ticket includes Deer Park and all attractions"
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Thiruvananthapuram",
+    "name": "HH Uthradam Thirunal Marthanda Varma Chithralayam",
+    "price_raw": "Adults ₹30, foreigners ₹75",
+    "fee_indian": 30,
+    "fee_foreigner": 75,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Thiruvananthapuram",
+    "name": "Keralam Museum",
+    "price_raw": "Entry is ₹200 for foreigners, extra for a camera",
+    "fee_indian": null,
+    "fee_foreigner": 200,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Thiruvananthapuram",
+    "name": "Kuthiramalika Palace",
+    "price_raw": "Adults ₹50, foreigners ₹150",
+    "fee_indian": 50,
+    "fee_foreigner": 150,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Munnar",
+    "name": "Eravikulam (Rajamalai) National Park",
+    "price_raw": "Indian: {{INR|120}}, Foreigner: {{INR|400}}, Camera: {{INR|40}}",
+    "fee_indian": 120,
+    "fee_foreigner": 400,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Gwalior",
+    "name": "Gujari Mahal Archaeological Museum",
+    "price_raw": "₹10 for Indian citizens, ₹100 for foreigners, children under 15 are free",
+    "fee_indian": 10,
+    "fee_foreigner": 100,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Gwalior",
+    "name": "Jai Vilas Mahal",
+    "price_raw": "₹140 for Indian cititzens, ₹800 for foreigners +₹100 for camera",
+    "fee_indian": 140,
+    "fee_foreigner": 800,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Mumbai",
+    "name": "Bombay Natural History Society",
+    "price_raw": "₹650 for foreigners (refer to tickets for CSMVS)",
+    "fee_indian": null,
+    "fee_foreigner": null,
+    "note": "Says to refer to CSMVS tickets; looks like a shared ticket"
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Mumbai",
+    "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+    "price_raw": "₹40 for Indians, ₹650 for foreigners Audio guide worth ₹150 complimentary with the price for foreigners",
+    "fee_indian": 40,
+    "fee_foreigner": 650,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Pune",
+    "name": "Aga Khan Palace",
+    "price_raw": "₹25 for Indians, ₹100 for foreigners. Extra for photos",
+    "fee_indian": 25,
+    "fee_foreigner": 100,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Imphal",
+    "name": "Kangla Fort",
+    "price_raw": "₹10 for Indians, ₹50 for foreigners",
+    "fee_indian": 10,
+    "fee_foreigner": 50,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Bhubaneswar",
+    "name": "Khandagiri and Udayagiri",
+    "price_raw": "Udayagiri: ₹5 for Indians, ₹100 for foreigners. Khandagiri: ₹25 per head",
+    "fee_indian": null,
+    "fee_foreigner": null,
+    "note": "Separate prices for Udayagiri and Khandagiri"
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Bhubaneswar",
+    "name": "Nandankanan Zoological Park",
+    "price_raw": "Entry: ₹20 for Indian adults, ₹5 for Indian children between 3-12yrs, ₹100 for foreigners (you get a map free), Free for handicapped visitors. ₹50 for the safaris - the tickets are sold together even though the prices are quoted separately. Aquarium: ₹10 for adults, ₹5 for children, Paddle Boat: ₹25 for a 2-seater, ₹50 for a 4-seater and ₹100 for Family Boat. There are charges quoted for cameras, but no one seems to care about mobile cameras. ₹50/person for Battery Operated Vehicles (BOVs), but they will insist that you take on the entire 15-seater vehicle for ₹750",
+    "fee_indian": 20,
+    "fee_foreigner": 100,
+    "note": "Safari (₹50) said to be sold together with entry; not included"
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Puri",
+    "name": "Puri Light House",
+    "price_raw": "₹10 (Indian) and ₹25 (Foreigner)",
+    "fee_indian": 10,
+    "fee_foreigner": 25,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Cuttack",
+    "name": "Netaji Birth Place Museum",
+    "price_raw": "₹10 (Indians) ₹200 (Foreigners)",
+    "fee_indian": 10,
+    "fee_foreigner": 200,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Jaipur",
+    "name": "Amber Fort",
+    "price_raw": "₹100/20 for Indian adult/student and ₹500/100 for foreign adult/student. Included in the '''Composite Ticket'''. There is a special evening viewing from 6:30-9AM, ₹100 for all, Composite Ticket not valid. Camera: free. Audioguides ₹200. Elephant rides: ₹1100. Consider not taking elephant rides as there have been many reports of these animals not being kept and cared for in humane ways",
+    "fee_indian": 100,
+    "fee_foreigner": 500,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Jaipur",
+    "name": "Jaigarh Fort",
+    "price_raw": "₹35/100 for Indian/foreigner. Camera: ₹50 (if you do not disclose that you have a camera and later the police/their person sees you talking a photo (e.g. with your phone) they may ask you to show your ticket, and if you don't have one, will either ask you to buy the ₹50 ticket or penalise you). Video ₹200. Automobile ₹50",
+    "fee_indian": 35,
+    "fee_foreigner": 100,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Jaipur",
+    "name": "Nahargarh Fort",
+    "price_raw": "₹50/200 for Indians/foreigners. Included in the 5-monument Composite Ticket. ₹400/₹700 (Indian/foreigners) for the tour of the Wax Museum and the Sheesh Mahal.",
+    "fee_indian": 50,
+    "fee_foreigner": 200,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Jaipur",
+    "name": "City Palace",
+    "price_raw": "₹400 for Indians, ₹1200 for foreigners, half price(₹200/₹600) for students, children below 12, Indian senior citizens and Indian defense personnel; a composite ticket (₹500/₹300) for Indians (₹1700/₹850) for foreigners gives extra access to Jaigarh Fort and Royal Cenotaphs",
+    "fee_indian": 400,
+    "fee_foreigner": 1200,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Jaipur",
+    "name": "Hawa Mahal",
+    "price_raw": "₹10 for Indians, ₹200 for foreigners. Included in the Composite Ticket, free on 18 May. Camera free",
+    "fee_indian": 10,
+    "fee_foreigner": 200,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Jaipur",
+    "name": "Galtaji",
+    "price_raw": "₹100 for foreigners, ₹150 camera charge",
+    "fee_indian": null,
+    "fee_foreigner": 100,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Jaipur",
+    "name": "Iswari Minar Swarga Sal",
+    "price_raw": "Indian/foreigner: ₹5/10, camera/video: ₹10/20",
+    "fee_indian": 5,
+    "fee_foreigner": 10,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Jaipur",
+    "name": "Jantar Mantar",
+    "price_raw": "₹40 for Indians, ₹200 for foreigners",
+    "fee_indian": 40,
+    "fee_foreigner": 200,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Jaipur",
+    "name": "Sisodia Rani Palace and Garden",
+    "price_raw": "₹50/200 for Indians/foreigners",
+    "fee_indian": 50,
+    "fee_foreigner": 200,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Jaipur",
+    "name": "Vidyadhar Garden",
+    "price_raw": "₹50/200 for Indians/foreigners",
+    "fee_indian": 50,
+    "fee_foreigner": 200,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Jaipur",
+    "name": "Zoological Garden",
+    "price_raw": "₹10/100 for Indians/foreigners",
+    "fee_indian": 10,
+    "fee_foreigner": 100,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Jaipur",
+    "name": "Albert Hall Museum",
+    "price_raw": "₹40/300 for Indians/foreigners. ₹20/150 for Indian/non-Indian students. Students must carry their student identity cards.Included in the 5-monument ''Composite Ticket''",
+    "fee_indian": 40,
+    "fee_foreigner": 300,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Jodhpur",
+    "name": "Jaswant Thada",
+    "price_raw": "Entry ₹50 foreigners, ₹30 Indian. It is also free on the birthday of the Fort (about the 12th of May)",
+    "fee_indian": 30,
+    "fee_foreigner": 50,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Chennai",
+    "name": "Fort St. George",
+    "price_raw": "Fort Museum: children under 15 years free, Indians ₹5, foreigners US$20",
+    "fee_indian": 5,
+    "fee_foreigner": null,
+    "note": "Foreigner fee is in US$, not rupees"
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Madurai",
+    "name": "Thirumalai Nayakkar Mahal",
+    "price_raw": "₹50 for foreigners and ₹10 for Indians",
+    "fee_indian": 10,
+    "fee_foreigner": 50,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Ooty",
+    "name": "Government Museum",
+    "price_raw": "'''Tickets:''' Adult: ₹10, Children: ₹5, Foriegner: ₹100, Foreign children: ₹75, still camera: ₹100 and video camera: ₹200",
+    "fee_indian": 10,
+    "fee_foreigner": 100,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Hyderabad",
+    "name": "Light and Sound Show",
+    "price_raw": "Price for foreigners ₹50/100 for normal/executive tickets",
+    "fee_indian": null,
+    "fee_foreigner": 50,
+    "note": "Show ticket; normal (not executive) price taken"
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Hyderabad",
+    "name": "Charminar",
+    "price_raw": "₹25, Children below 11 free (for Indians), ₹300 (for foreigners), video cameras are charged ₹25 extra",
+    "fee_indian": 25,
+    "fee_foreigner": 300,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Hyderabad",
+    "name": "Chowmahalla Palace",
+    "price_raw": "₹50 (for Indians), ₹400 (for foreigners), camera permit ₹50",
+    "fee_indian": 50,
+    "fee_foreigner": 400,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Hyderabad",
+    "name": "Salar Jung Museum",
+    "price_raw": "₹20 for Indians and ₹500 for foreigners",
+    "fee_indian": 20,
+    "fee_foreigner": 500,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Hyderabad",
+    "name": "Sudha Car Museum",
+    "price_raw": "₹150 for adults, ₹120 fro childern, ₹500 for foreigners (₹100 extra for camera or mobile photography)",
+    "fee_indian": 150,
+    "fee_foreigner": 500,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Agra",
+    "name": "Mehtab Bagh",
+    "price_raw": "₹50 for Indians, ₹300 for foreigners. The ADA Taj Mahal View Point costs ₹200",
+    "fee_indian": 50,
+    "fee_foreigner": 300,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Agra",
+    "name": "Tomb of Itimad-ud-Daulah",
+    "price_raw": "₹300 for foreigners",
+    "fee_indian": null,
+    "fee_foreigner": 300,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Lucknow",
+    "name": "Bara Imambara",
+    "price_raw": "₹500 for foreigners",
+    "fee_indian": null,
+    "fee_foreigner": 500,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Lucknow",
+    "name": "The Residency",
+    "price_raw": "₹300 for foreigners, ₹25 for Indian citizens",
+    "fee_indian": 25,
+    "fee_foreigner": 300,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Mathura",
+    "name": "Government Museum",
+    "price_raw": "Adults ₹5, children ₹2, foreigners ₹25, camera fee ₹20",
+    "fee_indian": 5,
+    "fee_foreigner": 25,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Rishikesh",
+    "name": "Chaurasi Kutia",
+    "price_raw": "₹150 (Indians), ₹600 (Foreigners)",
+    "fee_indian": 150,
+    "fee_foreigner": 600,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Kolkata",
+    "name": "Acharya Jagadish Chandra Bose Indian Botanic Garden",
+    "price_raw": "foreigners: ₹50; Indians: ₹5",
+    "fee_indian": 5,
+    "fee_foreigner": 50,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Kolkata",
+    "name": "Indian Museum",
+    "price_raw": "₹75 (for Indian adults), ₹20 (for children under 18), ₹500 (for foreign citizens)",
+    "fee_indian": 75,
+    "fee_foreigner": 500,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Kolkata",
+    "name": "Victoria Memorial",
+    "price_raw": "Garden: ₹4 for Indians. Museum: ₹20 for Indians and ₹150 for foreigners. Camera free. Light and sound shows: ₹10 and ₹20",
+    "fee_indian": 20,
+    "fee_foreigner": 150,
+    "note": "Separate garden and museum prices"
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Kolkata",
+    "name": "Raja Rammohan Roy Memorial Museum",
+    "price_raw": "Indian children (up to 11 years) ₹5, Indian adults ₹10, foreigners ₹50",
+    "fee_indian": 10,
+    "fee_foreigner": 50,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Kolkata",
+    "name": "Gurusaday Museum",
+    "price_raw": "Students ₹2, adult Indians ₹10, foreigners ₹50",
+    "fee_indian": 10,
+    "fee_foreigner": 50,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Darjeeling",
+    "name": "Padmaja Naidu Himalayan Zoological Park",
+    "price_raw": "₹50 SAARC countries, ₹100 foreigners. Includes entrance to Himalayan Mountaineering Institute",
+    "fee_indian": 50,
+    "fee_foreigner": 100,
+    "note": "Indian price not stated (only SAARC); ticket also covers Himalayan Mountaineering Institute"
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Port Blair",
+    "name": "Cellular Jail",
+    "price_raw": "₹30 (Indians); ₹100 (foreigners)",
+    "fee_indian": 30,
+    "fee_foreigner": 100,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Delhi",
+    "name": "Qutb Minar",
+    "price_raw": "₹ 20/250 Indians/foreigners",
+    "fee_indian": 20,
+    "fee_foreigner": 250,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Delhi",
+    "name": "Purana Qila",
+    "price_raw": "₹25 for Indians, ₹100 for foreigners",
+    "fee_indian": 25,
+    "fee_foreigner": 100,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Delhi",
+    "name": "Humayun's Tomb",
+    "price_raw": "₹ 40/600, Indians/foreigners",
+    "fee_indian": 40,
+    "fee_foreigner": 600,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Delhi",
+    "name": "Sunder Nursery",
+    "price_raw": "₹200 for foreigners",
+    "fee_indian": null,
+    "fee_foreigner": 200,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Delhi",
+    "name": "National Handicrafts and Handlooms Museum",
+    "price_raw": "Foreigners: ₹150, Indians: Free",
+    "fee_indian": 0,
+    "fee_foreigner": 150,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Delhi",
+    "name": "National Museum",
+    "price_raw": "₹500 for foreigners (includes useful audioguide), ₹20 Indians (optional audioguide ₹150 extra), ₹1 for Indian students, plus ₹300 if you want to use a camera. Decent restaurant on the second floor (lunch buffet ₹200). A cloakroom is free for customers",
+    "fee_indian": 20,
+    "fee_foreigner": 500,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Delhi",
+    "name": "Tomb of Safadar Jang",
+    "price_raw": "₹5 for Indians, ₹100 for foreigners",
+    "fee_indian": 5,
+    "fee_foreigner": 100,
+    "note": null
+  },
+  {
+    "source_file": "see.json",
+    "page_title": "Srinagar",
+    "name": "SPS Museum",
+    "price_raw": "Indian citizens ₹10, foreigners ₹50, students ₹5",
+    "fee_indian": 10,
+    "fee_foreigner": 50,
+    "note": null
+  },
+  {
+    "source_file": "do.json",
+    "page_title": "Guwahati",
+    "name": "Assam State Zoo and Botanical Garden",
+    "price_raw": "Adults ₹30 for Indians, ₹100 for foreigners; children 5-12: ₹10 for Indians, ₹30 for foreigners; all children under 5 free; ₹50 for car parking. There are also fees for photography",
+    "fee_indian": 30,
+    "fee_foreigner": 100,
+    "note": null
+  },
+  {
+    "source_file": "do.json",
+    "page_title": "Munnar",
+    "name": "Trekking in Mannavanchola Forest",
+    "price_raw": "Fee ₹.300 for Indians and ₹.650 for foreigners",
+    "fee_indian": null,
+    "fee_foreigner": null,
+    "note": "Trekking fee, not an entry fee"
+  },
+  {
+    "source_file": "do.json",
+    "page_title": "Agra",
+    "name": "Taj Nature Walk",
+    "price_raw": "Indian nationals ₹40 (up to 5 years free, 5 to 10 years ₹20), foreigners ₹100",
+    "fee_indian": 40,
+    "fee_foreigner": 100,
+    "note": null
+  },
+  {
+    "source_file": "do.json",
+    "page_title": "Delhi",
+    "name": "National Zoological Park",
+    "price_raw": "Foreigner: ₹ 100, Indian: ₹ 20",
+    "fee_indian": 20,
+    "fee_foreigner": 100,
+    "note": null
+  },
+  {
+    "source_file": "sleep.json",
+    "page_title": "Mumbai",
+    "name": "ITC Grand Central",
+    "price_raw": "₹15,000-22,000, ₹400-525 for foreigners",
+    "fee_indian": null,
+    "fee_foreigner": null,
+    "note": "Hotel room rate, not an entry fee"
+  },
+  {
+    "source_file": "sleep.json",
+    "page_title": "Hyderabad",
+    "name": "Hotel Harsha",
+    "price_raw": "₹ 1,600-2,500 (higher rates for foreigners, payable in US dollars)",
+    "fee_indian": null,
+    "fee_foreigner": null,
+    "note": "Hotel room rate, not an entry fee"
+  },
+  {
+    "source_file": "sleep.json",
+    "page_title": "Hyderabad",
+    "name": "The Golkonda Hotel",
+    "price_raw": "₹ 5,000-9,000 (extra for foreigners paying in dollars)",
+    "fee_indian": null,
+    "fee_foreigner": null,
+    "note": "Hotel room rate, not an entry fee"
+  },
+  {
+    "source_file": "sleep.json",
+    "page_title": "Hyderabad",
+    "name": "Hotel Baseraa",
+    "price_raw": "₹ 2,500-6,500 (extra for foreigners paying in dollars)",
+    "fee_indian": null,
+    "fee_foreigner": null,
+    "note": "Hotel room rate, not an entry fee"
+  }
+]

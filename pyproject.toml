@@ -7,10 +7,16 @@ authors = [
     { name = "AryanKulkarni11042005", email = "aryan.kulkarni@vit.edu.in" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "httpx>=0.29.0",
+    "mwparserfromhell>=0.7.3",
+]
 
 [project.scripts]
 ai-travel-agent = "ai_travel_agent:main"
+
+[tool.uv]
+package = false
 
 [build-system]
 requires = ["uv_build>=0.12.10,<0.13.0"]
