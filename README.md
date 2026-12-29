@@ -1,4 +1,5 @@
 ### AI Travel Agent
 
 
-Just me trying out stuff on my own and trying to make a product without using AI or using minimal AI 
+## Data
+Place data is adapted from [Wikivoyage](https://en.wikivoyage.org), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each record in `places.json` links to its source page. Prices and listings were cleaned and may be outdated.
