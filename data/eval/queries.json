@@ -1,0 +1,28 @@
+[
+  {
+    "query": "ancient caves on an island",
+    "city": "Mumbai",
+    "kind": "see",
+    "expected": ["Cave 1", "Cave 2 - 5", "Cave 6 & 7"]
+  },
+  {
+    "query": "Historical British Structure",
+    "city": "Mumbai",
+    "kind": "see",
+    "expected": ["Chhatrapati Shivaji Maharaj Terminus", "Bombay High Court", "Rajabai Clock Tower"]
+  },
+  {
+    "query": "Jewish place of worship",
+    "city": "Mumbai",
+    "kind": "see",
+    "expected": [
+      "Kenesseth Eliyahoo Synagogue",
+      "Magen David Synagogue",
+      "Magen Hasidim Synagogue",
+      "Tiphaereth Israel Synagogue",
+      "Gate of Mercy Synagogue",
+      "Shaare Rason Synagogue",
+      "Chabad Nariman House"
+    ]
+  }
+]
